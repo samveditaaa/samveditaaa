@@ -84,7 +84,13 @@ B.Tech Artificial Intelligence & Machine Learning | Batch of 2027
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=samveditaaa&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
+<p align="center">
+<img src="https://github-readme-stats.shion.dev/api?username=samveditaaa&theme=tokyonight&hide_border=true&show_icons=true" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=samveditaaa&theme=tokyonight&hide_border=true&layout=compact" />
+</p>
 
 ---
 
