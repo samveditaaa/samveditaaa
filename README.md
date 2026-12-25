@@ -73,30 +73,6 @@ B.Tech Artificial Intelligence & Machine Learning | Batch of 2027
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
-## 🚀 Featured Projects
-
-### 📋 TaskFlow — Task Management System
-A web-based task management application featuring project organization, task prioritization, CRUD operations, REST APIs and progress tracking.
-
-**Tech Stack:** Python, Flask, JavaScript, SQLite, REST API
-
-### 🤖 InterviewIQ — AI Interview Evaluator
-An NLP-based interview preparation application designed to evaluate interview responses and provide feedback.
-
-**Tech Stack:** Python, NLP, Scikit-learn, Streamlit
-
-### 🏠 IBM House Price Prediction
-A machine learning application for predicting house prices using data preprocessing, regression and an interactive interface.
-
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Streamlit
-
-[View Repository](https://github.com/samveditaaa/IBM_House_Price_Prediction)
-
-### 📊 Student Performance Analytics Dashboard
-A data visualization dashboard for analyzing student performance and identifying academic trends.
-
-[View Repository](https://github.com/samveditaaa/Student-Performance-Analytics-Dashboard)
-
 ## 🏅 Certifications
 
 - Oracle Cloud Infrastructure 2024 Foundations Associate
